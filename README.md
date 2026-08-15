@@ -1,3 +1,5 @@
+
+
 # 🚀 Instalação do WSL2 e Docker no Ubuntu 20.04 🎉
 
 ![WSL2 e Docker no Ubuntu 20.04](https://i.ibb.co/234Ccf7/WSL-DOCKER-1.png)
@@ -25,7 +27,7 @@ Set-ExecutionPolicy -Scope LocalMachine -ExecutionPolicy Bypass
 $DownloadPath = "$([Environment]::GetFolderPath([Environment+SpecialFolder]::UserProfile))\Downloads"; Invoke-WebRequest -Uri https://raw.githubusercontent.com/barrosohub/autoinstaller_wsl2_with_ubuntu_20_04_and_docker/master/install_wsl2_ubuntu_20_04_docker.ps1 -OutFile "$DownloadPath\install_wsl2_ubuntu_20_04_docker.ps1"; Copy-Item "$DownloadPath\install_wsl2_ubuntu_20_04_docker.ps1" "$DownloadPath\autoinstall_wsl.ps1"; Remove-Item "$DownloadPath\install_wsl2_ubuntu_20_04_docker.ps1"; Start-Process explorer.exe -ArgumentList "/select, `"$DownloadPath\autoinstall_wsl.ps1`""
 ```
 
-5. Execute o arquivo **autoinstall_wsl.ps1** como administrador. Para fazer isso, clique com o botão direito do mouse no ícone do PowerShell e selecione "Executar como administrador" ou "Run as Administrator". 📥
+5. Execute o arquivo **autoinstall_wsl.ps1** como administrador. Para fazer isso, clique com o botão direito do mouse no arquivo **autoinstall_wsl.ps1** e selecione "Executar como administrador" ou "Run as Administrator". 📥
 6. O script verificará se o WSL2 e o Ubuntu 20.04 estão instalados. Se não estiverem, ele iniciará o processo de instalação. 🧪
 7. Caso o WSL2 e o Ubuntu 20.04 estejam instalados corretamente, o script verificará se o Docker está instalado no WSL. Se não estiver, ele instalará o Docker. 🐳
 *(Após ter instalado o WSL pela primeira vez na sua máquina, **você precisa reiniciar pelo menos 1 vez**.)*
